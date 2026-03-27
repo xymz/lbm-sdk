@@ -6,5 +6,5 @@ require (
 	github.com/hashicorp/go-getter v1.6.1
 	github.com/otiai10/copy v1.2.0
 	github.com/stretchr/testify v1.6.1
-	github.com/ulikunitz/xz v0.5.10 // indirect
+	github.com/ulikunitz/xz v0.5.14 // indirect
 )
